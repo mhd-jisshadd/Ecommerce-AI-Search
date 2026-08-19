@@ -1,0 +1,380 @@
+[
+    {
+        "table": "CUSTOMERS",
+        "column": "customer_id",
+        "data_type": "str",
+        "sample_values": [
+            "hCT0x9JiGXBQ",
+            "PxA7fv9spyhx",
+            "g3nXeJkGI0Qw",
+            "EOEsCQ6QlpIg",
+            "mVz5LO2Vd6cL"
+        ],
+        "path": "Ecommerce Dataset → CUSTOMERS → customer_id",
+        "searchable_text": "Table CUSTOMERS. Column customer_id. Data type str. Sample values hCT0x9JiGXBQ, PxA7fv9spyhx, g3nXeJkGI0Qw, EOEsCQ6QlpIg, mVz5LO2Vd6cL."
+    },
+    {
+        "table": "CUSTOMERS",
+        "column": "customer_zip_code_prefix",
+        "data_type": "int64",
+        "sample_values": [
+            "58125",
+            "3112",
+            "4119",
+            "18212",
+            "88868"
+        ],
+        "path": "Ecommerce Dataset → CUSTOMERS → customer_zip_code_prefix",
+        "searchable_text": "Table CUSTOMERS. Column customer_zip_code_prefix. Data type int64. Sample values 58125, 3112, 4119, 18212, 88868."
+    },
+    {
+        "table": "CUSTOMERS",
+        "column": "customer_city",
+        "data_type": "str",
+        "sample_values": [
+            "varzea paulista",
+            "armacao dos buzios",
+            "jandira",
+            "uberlandia",
+            "ilhabela"
+        ],
+        "path": "Ecommerce Dataset → CUSTOMERS → customer_city",
+        "searchable_text": "Table CUSTOMERS. Column customer_city. Data type str. Sample values varzea paulista, armacao dos buzios, jandira, uberlandia, ilhabela."
+    },
+    {
+        "table": "CUSTOMERS",
+        "column": "customer_state",
+        "data_type": "str",
+        "sample_values": [
+            "SP",
+            "RJ",
+            "SP",
+            "MG",
+            "SP"
+        ],
+        "path": "Ecommerce Dataset → CUSTOMERS → customer_state",
+        "searchable_text": "Table CUSTOMERS. Column customer_state. Data type str. Sample values SP, RJ, SP, MG, SP."
+    },
+    {
+        "table": "ORDERS",
+        "column": "order_id",
+        "data_type": "str",
+        "sample_values": [
+            "Axfy13Hk4PIk",
+            "v6px92oS8cLG",
+            "Ulpf9skrhjfm",
+            "bwJVWupf2keN",
+            "Dd0QnrMk9Cj5"
+        ],
+        "path": "Ecommerce Dataset → ORDERS → order_id",
+        "searchable_text": "Table ORDERS. Column order_id. Data type str. Sample values Axfy13Hk4PIk, v6px92oS8cLG, Ulpf9skrhjfm, bwJVWupf2keN, Dd0QnrMk9Cj5."
+    },
+    {
+        "table": "ORDERS",
+        "column": "customer_id",
+        "data_type": "str",
+        "sample_values": [
+            "hCT0x9JiGXBQ",
+            "PxA7fv9spyhx",
+            "g3nXeJkGI0Qw",
+            "EOEsCQ6QlpIg",
+            "mVz5LO2Vd6cL"
+        ],
+        "path": "Ecommerce Dataset → ORDERS → customer_id",
+        "searchable_text": "Table ORDERS. Column customer_id. Data type str. Sample values hCT0x9JiGXBQ, PxA7fv9spyhx, g3nXeJkGI0Qw, EOEsCQ6QlpIg, mVz5LO2Vd6cL."
+    },
+    {
+        "table": "ORDERS",
+        "column": "order_status",
+        "data_type": "str",
+        "sample_values": [
+            "delivered",
+            "delivered",
+            "delivered",
+            "delivered",
+            "delivered"
+        ],
+        "path": "Ecommerce Dataset → ORDERS → order_status",
+        "searchable_text": "Table ORDERS. Column order_status. Data type str. Sample values delivered, delivered, delivered, delivered, delivered."
+    },
+    {
+        "table": "ORDERS",
+        "column": "order_purchase_timestamp",
+        "data_type": "str",
+        "sample_values": [
+            "2017-10-22 18:57:54",
+            "2018-06-20 21:40:31",
+            "2018-02-16 16:19:31",
+            "2018-08-18 18:04:29",
+            "2017-12-22 16:44:04"
+        ],
+        "path": "Ecommerce Dataset → ORDERS → order_purchase_timestamp",
+        "searchable_text": "Table ORDERS. Column order_purchase_timestamp. Data type str. Sample values 2017-10-22 18:57:54, 2018-06-20 21:40:31, 2018-02-16 16:19:31, 2018-08-18 18:04:29, 2017-12-22 16:44:04."
+    },
+    {
+        "table": "ORDERS",
+        "column": "order_approved_at",
+        "data_type": "str",
+        "sample_values": [
+            "2017-10-22 19:14:13",
+            "2018-06-20 22:20:20",
+            "2018-02-17 16:15:35",
+            "2018-08-18 18:15:16",
+            "2017-12-22 17:31:31"
+        ],
+        "path": "Ecommerce Dataset → ORDERS → order_approved_at",
+        "searchable_text": "Table ORDERS. Column order_approved_at. Data type str. Sample values 2017-10-22 19:14:13, 2018-06-20 22:20:20, 2018-02-17 16:15:35, 2018-08-18 18:15:16, 2017-12-22 17:31:31."
+    },
+    {
+        "table": "ORDERS",
+        "column": "order_delivered_timestamp",
+        "data_type": "str",
+        "sample_values": [
+            "2017-10-26 22:19:52",
+            "2018-07-03 22:51:22",
+            "2018-02-27 01:29:50",
+            "2018-08-27 20:03:51",
+            "2018-01-05 19:22:49"
+        ],
+        "path": "Ecommerce Dataset → ORDERS → order_delivered_timestamp",
+        "searchable_text": "Table ORDERS. Column order_delivered_timestamp. Data type str. Sample values 2017-10-26 22:19:52, 2018-07-03 22:51:22, 2018-02-27 01:29:50, 2018-08-27 20:03:51, 2018-01-05 19:22:49."
+    },
+    {
+        "table": "ORDERS",
+        "column": "order_estimated_delivery_date",
+        "data_type": "str",
+        "sample_values": [
+            "2017-11-09",
+            "2018-07-24",
+            "2018-03-08",
+            "2018-09-19",
+            "2018-01-18"
+        ],
+        "path": "Ecommerce Dataset → ORDERS → order_estimated_delivery_date",
+        "searchable_text": "Table ORDERS. Column order_estimated_delivery_date. Data type str. Sample values 2017-11-09, 2018-07-24, 2018-03-08, 2018-09-19, 2018-01-18."
+    },
+    {
+        "table": "ORDER_ITEMS",
+        "column": "order_id",
+        "data_type": "str",
+        "sample_values": [
+            "Axfy13Hk4PIk",
+            "v6px92oS8cLG",
+            "Ulpf9skrhjfm",
+            "bwJVWupf2keN",
+            "Dd0QnrMk9Cj5"
+        ],
+        "path": "Ecommerce Dataset → ORDER_ITEMS → order_id",
+        "searchable_text": "Table ORDER_ITEMS. Column order_id. Data type str. Sample values Axfy13Hk4PIk, v6px92oS8cLG, Ulpf9skrhjfm, bwJVWupf2keN, Dd0QnrMk9Cj5."
+    },
+    {
+        "table": "ORDER_ITEMS",
+        "column": "product_id",
+        "data_type": "str",
+        "sample_values": [
+            "90K0C1fIyQUf",
+            "qejhpMGGVcsl",
+            "qUS5d2pEAyxJ",
+            "639iGvMyv0De",
+            "1lycYGcsic2F"
+        ],
+        "path": "Ecommerce Dataset → ORDER_ITEMS → product_id",
+        "searchable_text": "Table ORDER_ITEMS. Column product_id. Data type str. Sample values 90K0C1fIyQUf, qejhpMGGVcsl, qUS5d2pEAyxJ, 639iGvMyv0De, 1lycYGcsic2F."
+    },
+    {
+        "table": "ORDER_ITEMS",
+        "column": "seller_id",
+        "data_type": "str",
+        "sample_values": [
+            "ZWM05J9LcBSF",
+            "IjlpYfhUbRQs",
+            "77p2EYxcM9MD",
+            "jWzS0ayv9TGf",
+            "l1pYW6GBnPMr"
+        ],
+        "path": "Ecommerce Dataset → ORDER_ITEMS → seller_id",
+        "searchable_text": "Table ORDER_ITEMS. Column seller_id. Data type str. Sample values ZWM05J9LcBSF, IjlpYfhUbRQs, 77p2EYxcM9MD, jWzS0ayv9TGf, l1pYW6GBnPMr."
+    },
+    {
+        "table": "ORDER_ITEMS",
+        "column": "price",
+        "data_type": "float64",
+        "sample_values": [
+            "223.51",
+            "170.8",
+            "64.4",
+            "264.5",
+            "779.9"
+        ],
+        "path": "Ecommerce Dataset → ORDER_ITEMS → price",
+        "searchable_text": "Table ORDER_ITEMS. Column price. Data type float64. Sample values 223.51, 170.8, 64.4, 264.5, 779.9."
+    },
+    {
+        "table": "ORDER_ITEMS",
+        "column": "shipping_charges",
+        "data_type": "float64",
+        "sample_values": [
+            "84.65",
+            "23.79",
+            "17.38",
+            "30.72",
+            "30.66"
+        ],
+        "path": "Ecommerce Dataset → ORDER_ITEMS → shipping_charges",
+        "searchable_text": "Table ORDER_ITEMS. Column shipping_charges. Data type float64. Sample values 84.65, 23.79, 17.38, 30.72, 30.66."
+    },
+    {
+        "table": "PAYMENTS",
+        "column": "order_id",
+        "data_type": "str",
+        "sample_values": [
+            "Axfy13Hk4PIk",
+            "v6px92oS8cLG",
+            "Ulpf9skrhjfm",
+            "bwJVWupf2keN",
+            "Dd0QnrMk9Cj5"
+        ],
+        "path": "Ecommerce Dataset → PAYMENTS → order_id",
+        "searchable_text": "Table PAYMENTS. Column order_id. Data type str. Sample values Axfy13Hk4PIk, v6px92oS8cLG, Ulpf9skrhjfm, bwJVWupf2keN, Dd0QnrMk9Cj5."
+    },
+    {
+        "table": "PAYMENTS",
+        "column": "payment_sequential",
+        "data_type": "int64",
+        "sample_values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+        ],
+        "path": "Ecommerce Dataset → PAYMENTS → payment_sequential",
+        "searchable_text": "Table PAYMENTS. Column payment_sequential. Data type int64. Sample values 1, 1, 1, 1, 1."
+    },
+    {
+        "table": "PAYMENTS",
+        "column": "payment_type",
+        "data_type": "str",
+        "sample_values": [
+            "credit_card",
+            "credit_card",
+            "credit_card",
+            "credit_card",
+            "credit_card"
+        ],
+        "path": "Ecommerce Dataset → PAYMENTS → payment_type",
+        "searchable_text": "Table PAYMENTS. Column payment_type. Data type str. Sample values credit_card, credit_card, credit_card, credit_card, credit_card."
+    },
+    {
+        "table": "PAYMENTS",
+        "column": "payment_installments",
+        "data_type": "int64",
+        "sample_values": [
+            "1",
+            "8",
+            "4",
+            "2",
+            "1"
+        ],
+        "path": "Ecommerce Dataset → PAYMENTS → payment_installments",
+        "searchable_text": "Table PAYMENTS. Column payment_installments. Data type int64. Sample values 1, 8, 4, 2, 1."
+    },
+    {
+        "table": "PAYMENTS",
+        "column": "payment_value",
+        "data_type": "float64",
+        "sample_values": [
+            "259.14",
+            "382.39",
+            "249.25",
+            "27.79",
+            "76.15"
+        ],
+        "path": "Ecommerce Dataset → PAYMENTS → payment_value",
+        "searchable_text": "Table PAYMENTS. Column payment_value. Data type float64. Sample values 259.14, 382.39, 249.25, 27.79, 76.15."
+    },
+    {
+        "table": "PRODUCTS",
+        "column": "product_id",
+        "data_type": "str",
+        "sample_values": [
+            "90K0C1fIyQUf",
+            "qejhpMGGVcsl",
+            "qUS5d2pEAyxJ",
+            "639iGvMyv0De",
+            "1lycYGcsic2F"
+        ],
+        "path": "Ecommerce Dataset → PRODUCTS → product_id",
+        "searchable_text": "Table PRODUCTS. Column product_id. Data type str. Sample values 90K0C1fIyQUf, qejhpMGGVcsl, qUS5d2pEAyxJ, 639iGvMyv0De, 1lycYGcsic2F."
+    },
+    {
+        "table": "PRODUCTS",
+        "column": "product_category_name",
+        "data_type": "str",
+        "sample_values": [
+            "toys",
+            "watches_gifts",
+            "costruction_tools_garden",
+            "toys",
+            "toys"
+        ],
+        "path": "Ecommerce Dataset → PRODUCTS → product_category_name",
+        "searchable_text": "Table PRODUCTS. Column product_category_name. Data type str. Sample values toys, watches_gifts, costruction_tools_garden, toys, toys."
+    },
+    {
+        "table": "PRODUCTS",
+        "column": "product_weight_g",
+        "data_type": "float64",
+        "sample_values": [
+            "491.0",
+            "440.0",
+            "2200.0",
+            "1450.0",
+            "300.0"
+        ],
+        "path": "Ecommerce Dataset → PRODUCTS → product_weight_g",
+        "searchable_text": "Table PRODUCTS. Column product_weight_g. Data type float64. Sample values 491.0, 440.0, 2200.0, 1450.0, 300.0."
+    },
+    {
+        "table": "PRODUCTS",
+        "column": "product_length_cm",
+        "data_type": "float64",
+        "sample_values": [
+            "19.0",
+            "18.0",
+            "16.0",
+            "68.0",
+            "17.0"
+        ],
+        "path": "Ecommerce Dataset → PRODUCTS → product_length_cm",
+        "searchable_text": "Table PRODUCTS. Column product_length_cm. Data type float64. Sample values 19.0, 18.0, 16.0, 68.0, 17.0."
+    },
+    {
+        "table": "PRODUCTS",
+        "column": "product_height_cm",
+        "data_type": "float64",
+        "sample_values": [
+            "12.0",
+            "14.0",
+            "16.0",
+            "3.0",
+            "4.0"
+        ],
+        "path": "Ecommerce Dataset → PRODUCTS → product_height_cm",
+        "searchable_text": "Table PRODUCTS. Column product_height_cm. Data type float64. Sample values 12.0, 14.0, 16.0, 3.0, 4.0."
+    },
+    {
+        "table": "PRODUCTS",
+        "column": "product_width_cm",
+        "data_type": "float64",
+        "sample_values": [
+            "16.0",
+            "17.0",
+            "16.0",
+            "48.0",
+            "12.0"
+        ],
+        "path": "Ecommerce Dataset → PRODUCTS → product_width_cm",
+        "searchable_text": "Table PRODUCTS. Column product_width_cm. Data type float64. Sample values 16.0, 17.0, 16.0, 48.0, 12.0."
+    }
+]
